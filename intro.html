@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقدمة نظام الحضور الإلكتروني</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e8f0ff, #fdfdfd);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(6px);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .title {
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: #0d47a1;
+            margin-bottom: 30px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .intro p {
+            font-size: 20px;
+            line-height: 2;
+            color: #333;
+            text-align: justify;
+        }
+
+        .divider {
+            margin: 40px 0;
+            height: 3px;
+            background: linear-gradient(to left, #0d47a1, #90caf9, transparent);
+            border-radius: 5px;
+        }
+
+        .goals {
+            text-align: center;
+        }
+
+        .goals h2 {
+            font-size: 32px;
+            color: #1565c0;
+            margin-bottom: 25px;
+        }
+
+        .goals ol {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: right;
+            font-size: 19px;
+            line-height: 1.9;
+            color: #222;
+        }
+
+        .goals ol li {
+            background: #f1f8ff;
+            margin-bottom: 15px;
+            padding: 14px 18px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .video-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        video {
+           width: 90%;
+max-width: 800px;
+height: auto; /* زيادة طول الفيديو */
+border-radius: 18px;
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+object-fit: cover;
+}
+        
+
+        .btn-enter {
+            display: block;
+            margin: 50px auto 0;
+            padding: 18px 55px;
+            font-size: 24px;
+            font-weight: bold;
+            border: none;
+            border-radius: 40px;
+            background: linear-gradient(135deg, #0d47a1, #42a5f5);
+            color: #fff;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(13, 71, 161, 0.35);
+            transition: all 0.3s ease;
+        }
+
+        .btn .btn-enter:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="title">نظام الحضور الإلكتروني باستخدام QR Code</div>
+
+        <div class="intro">
+            <p>
+                في ظل التطور التكنولوجي والتحول الرقمي في المؤسسات التعليمية، أصبح الاعتماد على الأنظمة الإلكترونية
+                ضرورة أساسية لتحسين
+                كفاءة العمل وتوفير الوقت والجهد. ومن هذا المنطلق، تم تصميم نظام الحضور والغياب الإلكتروني باستخدام QR
+                Code ليكون بديلاً
+                عصريًا وفعّالًا عن الطرق التقليدية.
+                يعتمد النظام على قيام الطالب بمسح رمز الاستجابة السريعة (QR Code) باستخدام هاتفه المحمول، ثم إدخال
+                بياناته الأساسية، ليتم
+                تسجيل حضوره تلقائيًا في قاعدة البيانات دون الحاجة إلى التوقيع اليدوي.
+                يحقق هذا النظام السرعة والدقة، ويمنع التلاعب في تسجيل الحضور، كما يسهّل على الإدارة متابعة الحضور
+                واستخراج التقارير.
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="goals">
+            <h2>أهداف نظام الحضور الإلكتروني</h2>
+            <ol>
+                <li>تسهيل عملية تسجيل الحضور والغياب.</li>
+                <li>تقليل الوقت والمجهود المبذول في التسجيل اليدوي.</li>
+                <li>ضمان دقة البيانات ومنع التلاعب.</li>
+                <li>ربط الحضور بدرجات التقييم تلقائيًا.</li>
+                <li>إنشاء قاعدة بيانات منظمة للطلاب.</li>
+                <li>مواكبة التحول الرقمي في التعليم.</li>
+            </ol>
+        </div>
+
+        <div class="video-container">
+            <video controls>
+                <source src="برومو.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+        </div>
+
+        <button class="btn-enter" onclick="window.location.href='main.html'">الدخول إلى النظام</button>
+    </div>
+</body>
+
+</html>
